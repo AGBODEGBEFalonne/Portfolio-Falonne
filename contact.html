@@ -1,0 +1,279 @@
+ <!DOCTYPE html>
+ <html lang="fr">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+
+     <div class="main">
+          <div class="menu">
+            <div class="icone"></div>
+     <nav class="navbar">
+            <ul>
+                 <li><a href="index.html">Accueil</a></li>
+                <li> <a href="a propos de moi.html">A propos de moi</a></li>
+                <li> <a href="competences.html">Compétences</a></li>
+                <li> <a href="projets.html">Projets</a></li>
+                <li> <a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+          </div>
+<section id="contact" >
+        <div class="fax">
+        <h2>Me Contacter☎️</h2>
+        <div class="liens-sociaux">
+       <p>
+         Email: <a href="mailto:agbodegbefalonne@gmail.com">agbodegbefalonne@gmail.com</a><br><br>
+       </p>
+        <a href="tel: +2290146585662 / +2290192745079">Numéro de téléphone : +2290146585662 / +2290192745079</a><br><br>
+        </div>
+
+          <form action="https://formspree.io/f/xpqybdev" method="post" id="ContactForm">
+            <input type="text" id="nom" name="nom" placeholder="Entrez votre nom"/><br><br>
+            <input type="text" id="email" name="email"  placeholder="Entrez votre email"/><br><br>
+            <textarea id="message" name="message" placeholder="Entrez votre message"></textarea><br><br>
+            <button type="submit" id="submit" onclick="validerFormulaire()">Envoyer</button>
+        </form>
+        </div>
+    </section>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-image: url("Photo-contact.jpeg");font-family: Arial;
+        }
+        body::before{
+            content: "";position: fixed;top: 0;left: 0;width: 100%;height: 100%;background-size: cover;background-position: center;
+        }
+        
+    .main{
+    width: 100%;background:linear-gradient(to top , rgba(0,0,0,0,5)50%, rgba(0,0,0,0,5)50%);background-position: center;background-size: cover;height: auto;box-sizing: border-box;padding-top: 100px;
+}
+.menu{
+    width: 100%;height: 75px;margin: auto;display: flex;align-items: center;justify-content: space-between;padding: 0 40px;
+}
+.navbar{
+     padding: 30px;background-color: #2fad66;position: fixed;width: 100%;top: 0;z-index: 1000;left: 0;
+}
+.navbar a:hover{
+width: 100%;color: blueviolet;
+}
+ul{
+display: flex;justify-content:space-between;list-style: none;margin: 0;padding: 10px 50px; align-items:center;flex-wrap: wrap;
+}
+ul li{
+    margin: 0 30px;
+}
+ul li a{
+    text-decoration: none;color: #ffffff;font-family: Arial;font-weight: bold;font-size: 22px;position: relative;
+}
+ul li a::after{
+    content: "";position: absolute;width: 0%;height: 3px;left: 0;bottom: -5px;background-color: white;transition: 0.3s;}
+        #contact{
+            max-width: 700px;margin: 120px auto;padding: 40px;position: relative;color: rgb(80, 255, 112);
+        }
+        .fax h2{
+            font-size: 40px;color: rgb(80, 255, 86);margin-bottom: 30px;border-bottom: 3px solid rgb(80, 255, 100);padding-bottom: 10px;
+        }
+        .liens-sociaux{
+            display: block;color: #4e8d0f;text-decoration: none;font-size: 20px;margin-bottom: 10px;transition: 0.3s;
+        }
+        .liens-sociaux a:hover{
+            color:rgba(27, 35, 1, 0.815);
+        }
+        #ContactForm{
+            background: rgba(255,255,255, 0.05);border: 1px solid #4e8d0f;border-radius: 15px;padding: 30px;background-color: #333;width: 100%;
+        }
+        #ContactForm input,#ContactForm textarea{
+            width: 100%;padding: 15px;margin-bottom: 20px;background: rgba(255,255,255, 0.08);border: 1px solid #4e8d0f;border-radius: 5px;color: #ffffff;font-size: 16px;font-family: Arial;background-color: black;box-sizing: border-box;
+        }
+        #ContactForm textarea{
+            height: 180px;resize: none;
+        }
+        #ContactForm input::placeholder,#ContactFormtextarea::placeholder{
+            color: #aaaaaa;
+        }
+        #submit{
+            width: 100%;padding: 15px;background: #4e8d0f;color: #ffffff;border: none;border-radius: 7px;font-size: 18px;font-weight: bold;cursor: pointer;transition: 0.3s;margin-top: 10px;position: static;display: block;
+        }
+        #submit:hover{
+            background: #cc5a00;
+        }
+         .dark{
+    background-image:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)) ,url("Photo-contact.jpeg");
+    height: 100px;}
+    button{
+    color: #ffffff;cursor: pointer;font-size: 18px;border-radius: 5px;right: 20px;position: absolute;top: 25px;background-color: #444;border: none;;padding: 10px 10px; margin-top: 70px;margin-right: 82%; 
+    }
+    
+/* --- Tablettes (max 768px) --- */
+@media (max-width: 768px) {
+
+    .menu {
+        height: auto;
+        padding: 10px 20px;
+        flex-wrap: wrap;
+    }
+
+    .navbar {
+        padding: 15px;
+    }
+
+    ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    ul li {
+        margin: 8px 0;
+    }
+
+    ul li a {
+        font-size: 18px;
+    }
+
+    #contact {
+        margin: 80px;
+        padding: 20px;
+        padding-top: 100px;
+    }
+
+    .fax h2 {
+        font-size: 30px;
+    }
+
+    #ContactForm {
+        padding: 20px;
+    }
+}
+
+/* --- Téléphones (max 480px) --- */
+@media (max-width: 480px) {
+
+    .menu {
+        flex-direction: column;
+        height: auto;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    ul li a {
+        font-size: 15px;
+    }
+
+    #contact {
+        margin: 80px;
+        padding: 15px;
+        padding-top: 100px;
+    }
+
+    .fax h2 {
+        font-size: 22px;
+    }
+
+    .liens-sociaux a {
+        font-size: 13px;
+    }
+
+    #ContactForm {
+        padding: 15px;
+    }
+
+    #ContactForm input,
+    #ContactForm textarea {
+        padding: 12px;
+        font-size: 15px;
+        width: 100%;
+    }
+
+    #submit {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    button {
+        position: relative;
+        top: 0;
+        right: 0;
+        margin: 10px auto;
+        display: block;
+    }
+    #ContactForm textarea{
+        height: 150px;
+    }
+}
+    </style>
+    <div><button type="button" onclick="toggleDark()"> Mode sombre</button></div>
+    <script>
+        function validerFormulaire() {
+    let nom = document.getElementById("nom").value;
+    let email = document.getElementById("email").value;
+    let message = document.getElementById("message").value;
+
+    if ( nom ==="" || email ==="" || message ==="" ){
+        alert("Veuillez remplir tous les champs !");
+        return ;
+    }
+
+    if (email.indexOf("@")=== -1){
+        alert("Veuillez entrez un email valide ! ") ;
+    }
+
+    alert("Merci" + nom + "Votre message a été bien envoyé.") ;
+    document.getElementById("nom").value = "";
+    document.getElementById("email").value = "";
+    document.getElementById("message").value = "";
+ } 
+           function toggleDark(){
+    document.body.classList.toggle('dark');}
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+  .social-wrapper {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    /* On s'assure que le conteneur est bien positionné */
+    position: relative; 
+    z-index: 9999; 
+    box-sizing: border-box;
+    background-color: bisque
+  }
+
+  .social-wrapper a {
+    display: inline-block;
+    font-size: 40px;
+    text-decoration: none;
+    transition: 0.2s;
+    /* FORCE LE CLIC : */
+    position: relative;
+    z-index: 10000;
+    pointer-events: auto !important; 
+    cursor: pointer !important;
+  }
+
+  .social-wrapper a:hover {
+    transform: scale(1.2);
+  }
+
+  /* Couleurs */
+  .fb { color: #1877F2; }
+  .wa { color: #25D366; }
+  .tk { color: #000000; }
+</style>
+
+<div class="social-wrapper">
+  <a href="https://www.facebook.com/profile.php?id=61557833108451" class="fb" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+  <a href="https://wa.me/2290146585662" class="wa" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+  <a href="https://www.tiktok.com/@pretty.girl3931" class="tk" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+</div>
+    </div>
+    </body>
+ </html>

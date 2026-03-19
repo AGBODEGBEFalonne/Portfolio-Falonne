@@ -1,0 +1,223 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>compétences</title>
+ </head>
+ <body>
+     <div class="main">
+          <div class="menu">
+            <div class="icone"></div>
+     <nav class="navbar">
+            <ul>
+                 <li><a href="index.html">Accueil</a></li>
+                <li> <a href="a propos de moi.html">A propos de moi</a></li>
+                <li> <a href="competences.html">Compétences</a></li>
+                <li> <a href="projets.html">Projets</a></li>
+                <li> <a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div><button type="button" onclick="toggleDark()"> Mode sombre</button></div>
+          </div>
+     <section id="competences">
+        <h2>Mes compétences</h2>
+        <div class="carte">
+            <h3> 🔎 Technique </h3>
+            <ul>
+                <li>HTML 5</li>
+                 <li>CSS 3</li>
+                 <li>Java Script</li>
+                 <li>Language C</li>
+                 <li>Excel</li>
+                 <li>Word</li>
+                 <li>Power Point</li>
+                 <li>Python</li>
+            </ul>
+            <h3>💆Transversales</h3>
+            <ul>
+                <li>Sociabilité</li>
+                 <li>Organisation</li>
+                  <li>Travail en équipe</li>
+                  <li>Dynamique</li>
+                  <li>Résolutions de problème</li>
+            </ul>
+        </div><br><br>
+        <div style="text-align: right;">
+         <a href="Cv_Falonne.pdf" download class="button-cv">📇 Télécharger mon CV</a>
+         </div>
+    </section>
+    <style>
+        *{
+            margin: 0;padding:0; box-sizing: border-box;
+        }       
+        body{
+         position: center;background-attachment: fixed;margin: 0;padding: 0;background-color: rgba(0,0,0,0,7);font-family: Arial; background-image: url("fond.jpg");
+        }
+        body::after{
+    content: "";position: fixed;top: 0;left: 0;width: 100%;height: 100%;background: rgba(0,0,0,0,5);z-index:-1;filter: brightness(0,5);background-size: cover;background-position: center;
+}
+.main{
+    width: 100%;background:linear-gradient(to top , rgba(0,0,0,0,5)50%, rgba(0,0,0,0,5)50%);background-position: center;background-size: cover;height: auto;box-sizing: border-box;padding-top: 100px;
+}
+.menu{
+    width: 100%;height: 75px;margin: auto;display: flex;align-items: center;justify-content: space-between;padding: 0 40px;
+}
+.navbar{
+     padding: 30px;background-color: #2fad66;position: fixed;width: 100%;top: 0;z-index: 1000;top:0;left: 0;
+}
+.navbar a:hover{
+width: 100%;color: blueviolet;
+}
+ul{
+display: flex;justify-content:space-between;list-style: none;margin: 0;padding: 10px 50px; align-items:center;flex-wrap: wrap;
+}
+ul li{
+    margin: 0 30px;
+}
+ul li a{
+    text-decoration: none;color: #ffffff;font-family: Arial;font-weight: bold;font-size: 22px;position: relative;
+}
+ul li a::after{
+    content: "";position: absolute;width: 0%;height: 3px;left: 0;bottom: -5px;background-color: white;transition: 0.3s;}
+#competences{
+    max-width: 800px; margin: 60px auto;  padding: 40px;color: #ffffff;
+}
+#competences h2{
+    font-size: 40px;margin-bottom: 40px;border-bottom: 3px solid #00ff6e;margin-bottom: 10px; color: black;}
+.carte{
+ border: 1px solid #00ff6e;border-radius: 10px;padding: 60px;margin-bottom: 30px;background-color: gray;min-height: 400px;
+}
+.carte h3{
+    color: black;-bottom: 15px;font-size: 30px;
+}
+.carte ul{
+    list-style: none;padding: 0;
+}
+.carte ul li{
+    padding: 8px 0;border-bottom: 1px solid rgba(225,114,0,0.2);font-size: 20px;
+}
+.button-cv{
+    font-size: 30px;font-weight: bold;align-items: right;color: black;cursor: pointer;justify-content: right;
+}
+ button{
+    color: #ffffff;cursor: pointer;font-size: 18px;border-radius: 5px;right: 20px;position: absolute;top: 25px;background-color: #444;border: none;;padding: 10px 10px; margin-top: 70px;margin-right: 82%; 
+    }
+ .dark{
+    background-image:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)) ,url("fond.jpg");
+    height: 100px;}
+    /* ========== RESPONSIVE COMPÉTENCES ========== */
+
+/* --- Tablettes (max 768px) --- */
+@media (max-width: 768px) {
+
+    .menu {
+        height: auto;
+        padding: 10px 20px;
+        flex-wrap: wrap;
+    }
+
+    .navbar {
+        padding: 15px;
+    }
+
+    ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    ul li {
+        margin: 8px 0;
+    }
+
+    ul li a {
+        font-size: 18px;
+    }
+
+    #competences {
+        max-width: 100%;
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    #competences h2 {
+        font-size: 30px;
+    }
+
+    .carte {
+        padding: 30px;
+        min-height: auto;
+    }
+
+    .carte h3 {
+        font-size: 24px;
+    }
+
+    .carte ul li {
+        font-size: 17px;
+    }
+
+    .button-cv {
+        font-size: 22px;
+    }
+}
+
+/* --- Téléphones (max 480px) --- */
+@media (max-width: 480px) {
+
+    .menu {
+        flex-direction: column;
+        height: auto;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    ul li a {
+        font-size: 15px;
+    }
+
+    #competences {
+        margin: 20px 10px;
+        padding: 15px;
+    }
+
+    #competences h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .carte {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    .carte h3 {
+        font-size: 20px;
+    }
+
+    .carte ul li {
+        font-size: 15px;
+        padding: 6px 0;
+    }
+
+    .button-cv {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    button {
+        position: relative;
+        top: 0;
+        right: 0;
+        margin: 10px auto;
+        display: block;}
+    }
+    </style>
+    <script>
+         function toggleDark(){
+    document.body.classList.toggle('dark');
+}
+    </script>
+ </body>
+ </html>

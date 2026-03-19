@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+background-size: cover;background-position: center;background-attachment: fixed;margin: 0;padding: 0;background-color: rgba(0,0,0,0,3);background-image: url("photo3.jpg");padding-top: 75px;
+}
+.dark{
+    background-image:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)) ,url("photo3.jpg");text-align: end;
+    height: 100px;
+    
+    }
+body::after{
+    content: "";position: fixed;top: 0;left: 0;width: 100%;height: 100%;background: rgba(0,0,0,0,7);z-index: -1;
+}
+.main{
+    width: 100%;background:linear-gradient(to top , rgba(0,0,0,0,5)50%, rgba(0,0,0,0,5)50%);background-position: center;background-size: cover;height: auto;box-sizing: border-box;margin: auto;display: flex;align-items: center;justify-content: space-between;padding: 0 40px;
+}
+.menu{
+    width: 100%;height: 75px;display: flex;align-items: center;justify-content: space-between;padding: 0 40px;position: fixed;background-color: #2fad66;
+}
+.navbar{
+     padding: 20px;background-color: #2fad66;position: fixed;width: 100%;top: 0;left:0;z-index: 1000;
+}
+.navbar a:hover{
+width: 100%;color: blueviolet;
+}
+.logo{
+    font-size: 30px;color: #ffffff;font-weight: bold;
+}
+ul{
+display: flex;justify-content:space-between;list-style: none;margin: 0;padding: 10px 50px; align-items:center;flex-wrap: wrap;
+}
+ul li{
+    margin: 0 30px;
+}
+ul li a{
+    text-decoration: none;color: #ffffff;font-family: Arial;font-weight: bold;font-size: 22px;position: relative;
+}
+ul li a::after{
+    content: "";position: absolute;width: 0%;height: 3px;left: 0;bottom: -5px;background-color: white;transition: 0.3s;
+}
+button{
+    color: #ffffff;cursor: pointer;font-size: 18px;border-radius: 5px;right: 20px;position: absolute;top: 25px;background-color: #444;border: none;;padding: 10px 20px; margin-top: 50px;margin-right: 82%; 
+}
+.accueil{
+padding-left:60px;height:auto;margin: 0;color: #ffffff;width: 100%;justify-content: space-between;min-height: 100vh;display: flex;flex-direction: row;
+}
+.accueil .par{
+    padding-left: 20px;padding-bottom: 25px;font-family: Arial;letter-spacing: 1.2px;line-height: 30px;margin-top: 0;
+}
+.accueil h1{
+    font-family: 'Times New Roman';font-size: 50px;padding-left: 20px;margin:0;letter-spacing: 2px;color: #ffffff;margin-top: 0;margin-bottom: 5px;
+}
+header{
+    width: 100%;position: relative
+}
+.accueil-contenu{
+    max-width: 600px;margin-top: 80px;
+}
+.accueil .nom{
+    font-size: 50px;color: #00ff6e
+} 
+button.t{
+    color: #ffffff;cursor: pointer;font-size: 18px;border-radius: 5px;right: 20px;position: absolute;top: 25px;background-color: #444;border: none;;padding: 10px 10px; margin-top: 70px;margin-right: 82%; 
+}
+#haut{
+    position: fixed;bottom: 30px;height: 50px;width: 50px;cursor: pointer;box-shadow: 0 4px 10px rgba(0,0,0,0,4);color: #ffffff;background:#4e8d0f;border-radius: 50%;border: none;transition: 0.3s;z-index: 999;font-size: 22px;right: 30px;left: auto;top: auto;
+}
+footer{
+    background-color: #1a1a1a;padding: 20px;text-align: center;border-top: 3px solid #4e8d0f;
+}
+footer p{
+color: #ffffff;font-size: 25px;font-weight: bold;
+}
+.accueil-photo{
+    width: 50%;text-align: right;padding-right: 200px;
+}
+.accueil-photo img{
+    width: 450px;height: 450px;object-fit: cover;border-radius: 50%;border: 5px solid #2fad66;box-shadow: 0 0 20px rgba(0,0,0,0,5);margin-top: 50px;
+}
+/* ========== RESPONSIVE ========== */
+
+/* --- Tablettes (max 768px) --- */
+@media (max-width: 768px) {
+
+    .menu {
+        height: auto;
+        padding: 10px 20px;
+        flex-wrap: wrap;
+    }
+
+    .navbar {
+        padding: 10px;
+    }
+
+    ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    ul li {
+        margin: 8px 0;
+    }
+
+    ul li a {
+        font-size: 18px;
+    }
+
+    .accueil {
+        flex-direction: column;
+        padding-left: 20px;
+        text-align: center;
+    }
+
+    .accueil h1 {
+        font-size: 35px;
+        padding-left: 0;
+    }
+
+    .accueil .nom {
+        font-size: 35px;
+    }
+
+    .accueil-contenu {
+        max-width: 100%;
+        margin-top: 40px;
+    }
+
+    .accueil-photo {
+        width: 100%;
+        text-align: center;
+        padding-right: 0;
+    }
+
+    .accueil-photo img {
+        width: 300px;
+        height: 300px;
+    }
+
+    footer p {
+        font-size: 18px;
+    }
+}
+
+/* --- Téléphones (max 480px) --- */
+@media (max-width: 480px) {
+
+    .menu {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    ul li a {
+        font-size: 15px;
+    }
+
+    .accueil h1 {
+        font-size: 26px;
+    }
+
+    .accueil .nom {
+        font-size: 26px;
+    }
+
+    .accueil .par {
+        font-size: 14px;
+        padding-left: 10px;
+        line-height: 24px;
+    }
+
+    .accueil-photo img {
+        width: 220px;
+        height: 220px;
+    }
+
+    button {
+        position: relative;
+        top: 0;
+        right: 0;
+        margin: 10px auto;
+        display: block;
+    }
+
+    #haut {
+        bottom: 15px;
+        width: 40px;
+        height: 40px;
+    }
+
+    footer p {
+        font-size: 15px;
+    }
+}
